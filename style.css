@@ -1,0 +1,42 @@
+/* ── Buttons ─────────────────────────────────────── */
+.orange-button {
+  background-color: orange !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+}
+
+.gray-button {
+  background-color: #5e6061 !important;
+}
+
+footer {
+  visibility: hidden;
+}
+
+/* ── Age-group radio pills ───────────────────────── */
+.age-radio .wrap {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.age-radio label {
+  border: 2px solid #ff8c00 !important;
+  border-radius: 999px !important;
+  padding: 6px 16px !important;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+
+.age-radio input[type="radio"]:checked + label,
+.age-radio label:has(input:checked) {
+  background-color: #ff8c00 !important;
+  color: #fff !important;
+}
+
+/* ── Audio player ────────────────────────────────── */
+.audio-player {
+  border-radius: 12px !important;
+  overflow: hidden;
+}
