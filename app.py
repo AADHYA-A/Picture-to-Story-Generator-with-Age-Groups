@@ -151,6 +151,7 @@ def create_interface():
     return app
 
 
+app = create_interface()
+
 if __name__ == "__main__":
-    app = create_interface()
     app.launch()
